@@ -1,15 +1,13 @@
-# java-labs
-Seperate section for practicing java development and Java Academic Research with java 's implementation to solve real problems!
+## Competitive Programming 
+Seperate section for practicing low level design using Competitive Programming 
 
-
-## Java Programs and Their Usecases 
 
 
 
 ## Clone Repository 
 ```txt
-git git@github.com:Gitanuj993/java-labs.git
-cd java-labs
+git git@github.com:Gitanuj993/codeforces-labs.git
+cd codeforces-labs
 ```
 
 
