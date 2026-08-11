@@ -1,3 +1,5 @@
+> badge codeforces
+
 ## Competitive Programming 
 Seperate section for practicing low level design using Competitive Programming 
 
